@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Music Quiz</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="tv">
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<div id="lobby" class="screen">
+  <h1>Family Music Quiz <small>adults only</small></h1>
+  <div class="columns">
+    <div class="join">
+      <canvas id="qr"></canvas>
+      <p>Scan to join, or go to<br><span id="address"></span><br>and type</p>
+      <div id="code"></div>
+      <p id="net" class="quiet"></p>
+    </div>
+    <div class="setup">
+      <div id="players"></div>
+      <div id="settings"></div>
+      <button id="start" class="big">Start the show</button>
+      <p id="warn"></p>
+      <p class="quiet">Arrows to move, OK to choose. Add a team name on the phone to play in teams. Select a name to remove it.</p>
+    </div>
+  </div>
+</div>
+
+<div id="stage" class="screen hidden">
+  <div class="top">
+    <svg id="host" viewBox="0 0 200 260" role="img" aria-label="The host">
+      <path d="M30 260 Q35 165 100 165 Q165 165 170 260 Z" fill="#6d1fb4"/>
+      <path d="M78 168 L100 240 L122 168 Z" fill="#fff"/>
+      <path d="M78 176 L100 188 L122 176 L122 198 L100 188 L78 198 Z" fill="#ffcf33"/>
+      <ellipse cx="100" cy="100" rx="56" ry="64" fill="#f0b58c"/>
+      <path d="M42 92 Q30 20 102 24 Q150 2 178 34 Q150 32 158 90 Q140 55 108 58 Q70 62 58 74 Z" fill="#2fd6c4"/>
+      <circle cx="44" cy="106" r="10" fill="#f0b58c"/><circle cx="156" cy="106" r="10" fill="#f0b58c"/>
+      <path d="M62 80 Q76 70 90 80 M112 74 Q126 62 140 76" stroke="#3a1d10" stroke-width="5" fill="none"/>
+      <circle cx="77" cy="95" r="7" fill="#1c1030"/><circle cx="124" cy="93" r="7" fill="#1c1030"/>
+      <path d="M100 98 Q90 122 104 122" stroke="#b9764f" stroke-width="4" fill="none"/>
+      <ellipse id="mouth" cx="102" cy="140" rx="20" ry="3" fill="#6b1026"/>
+      <path d="M70 134 Q102 126 132 130" stroke="#b9764f" stroke-width="3" fill="none"/>
+      <rect x="150" y="196" width="10" height="52" fill="#777" transform="rotate(20 155 222)"/>
+      <circle cx="165" cy="192" r="15" fill="#c9c9d4"/>
+    </svg>
+    <div class="card">
+      <h2 id="card-title"></h2>
+      <p id="ask"></p>
+      <div id="options"></div>
+    </div>
+    <div id="timer"></div>
+  </div>
+  <p id="caption"></p>
+  <div id="podiums"></div>
+  <div id="controls"></div>
+</div>
+
+<div id="final" class="screen hidden">
+  <div class="fireworks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <h1>Final scores</h1>
+  <div id="table"></div>
+  <p id="last-words"></p>
+  <button id="again" class="big">Play again</button>
+  <button id="back" class="big">Back to the lobby</button>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/clips.js"></script>
+<script src="js/relay.js"></script>
+<script src="js/qr.js"></script>
+<script src="js/deezer.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/tv.js"></script>
+</body>
+</html>

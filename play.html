@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz controller</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="phone">
+<header><strong>Family Music Quiz</strong> <span id="who"></span></header>
+<p id="status" role="status"></p>
+
+<form id="code-form" class="hidden">
+  <label for="code">Code on the telly</label>
+  <input id="code" maxlength="5" autocapitalize="characters" autocomplete="off">
+  <button>Find the game</button>
+</form>
+
+<form id="join-form" class="hidden">
+  <label for="name">Your name</label>
+  <input id="name" maxlength="20" autocomplete="off">
+  <label for="team">Team (leave empty to play on your own)</label>
+  <input id="team" maxlength="30" autocomplete="off">
+  <div id="teams"></div>
+  <button>Join</button>
+</form>
+
+<div id="watch" class="hidden">
+  <h2 id="title"></h2>
+  <p id="text-line"></p>
+  <p id="scores"></p>
+  <button id="leave" type="button" class="small">Change name or team</button>
+</div>
+
+<div id="answer" class="hidden">
+  <h2>Your go!</h2>
+  <p id="timer"></p>
+  <p id="ask"></p>
+  <div id="options"></div>
+  <form id="type-form">
+    <input id="text" maxlength="100" autocomplete="off" placeholder="Type your answer">
+    <button>Send</button>
+  </form>
+  <button id="repeat" type="button" class="small">Hear it again</button>
+  <button id="pass" type="button" class="small">Pass</button>
+</div>
+
+<script src="js/clips.js"></script>
+<script src="js/relay.js"></script>
+<script src="js/play.js"></script>
+</body>
+</html>
